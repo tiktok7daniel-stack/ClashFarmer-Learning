@@ -1,6 +1,6 @@
 {
- "t": 1795605255.7854142,
- "time": "2026-11-25 03:14:15",
+ "t": 1796658136.8582287,
+ "time": "2026-12-07 16:42:16",
  "ok": true,
  "items": [
   {
@@ -20,7 +20,7 @@
   {
    "name": "big_eyes",
    "state": "ok",
-   "value": "33 ms a picture on trt · accuracy 91.8%",
+   "value": "9 ms a picture on trt · mAP50 91.8%",
    "fix_ar": "",
    "detail": ""
   },
@@ -34,23 +34,23 @@
   {
    "name": "small_eyes",
    "state": "ok",
-   "value": "4 ms a picture on trt",
+   "value": "10 ms a picture on trt",
    "fix_ar": "",
    "detail": ""
   },
   {
    "name": "hand_model",
    "state": "ok",
-   "value": "accuracy 99.5% · 2 ms for 5 cards",
+   "value": "accuracy 99.5% · 6 ms for 5 cards",
    "fix_ar": "",
    "detail": ""
   },
   {
    "name": "one_look",
    "state": "ok",
-   "value": "31 ms a moment (31.8 looks a second)",
+   "value": "48 ms a moment (21.0 looks a second)",
    "fix_ar": "",
-   "detail": ""
+   "detail": "prep 3.7 ms · big 22.5 ms · models 7.9 ms · hand 0.1 ms · track 4.9 ms · total 39.1 ms · frame_age 31 ms"
   },
   {
    "name": "tensorrt",
@@ -62,20 +62,27 @@
   {
    "name": "card",
    "state": "ok",
-   "value": "busy 28% · memory 2936/8188 MB · 53°C",
+   "value": "busy 34% · memory 6241/8188 MB · 49°C",
+   "fix_ar": "",
+   "detail": ""
+  },
+  {
+   "name": "stream",
+   "state": "ok",
+   "value": "39 pictures a second arriving (asked 120)",
    "fix_ar": "",
    "detail": ""
   },
   {
    "name": "disk",
    "state": "ok",
-   "value": "444 GB free",
+   "value": "108 GB free",
    "fix_ar": "",
    "detail": ""
   }
  ],
- "big_ms": 33.0104875000643,
- "look_ms": 31.44017000004169,
+ "big_ms": 9.01937500020722,
+ "look_ms": 47.53550999885192,
  "summary_ar": "⚠ شغال، بس: العيون السريعة (YOLO26) لسه ما اتدربتش — صفحة التدريب ← «درّب العيون» (بيكمّل من مكانه)",
- "bot_version": "6.9.21"
+ "bot_version": "6.9.99"
 }
